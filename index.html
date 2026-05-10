@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Quiz App</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Main Quiz Container -->
+    <div class="quiz-container">
+
+        <!-- Quiz Header -->
+        <div class="quiz-header">
+
+            <h1>Quiz Master</h1>
+
+            <!-- Question Counter -->
+            <div class="question-count">
+                Question <span id="current-question">1</span> / 10
+            </div>
+
+            <!-- Timer -->
+            <div class="timer">
+                Time Left :
+                <span id="time">30</span>s
+            </div>
+
+        </div>
+
+        <!-- Quiz Body -->
+        <div class="quiz-body">
+
+            <!-- Question -->
+            <h2 id="question">
+                Loading Question...
+            </h2>
+
+            <!-- Answer Options -->
+            <div id="answer-buttons" class="answer-buttons">
+
+                <!-- Options will come from JavaScript -->
+
+            </div>
+
+        </div>
+
+        <!-- Quiz Footer -->
+        <div class="quiz-footer">
+
+            <!-- Skip Button -->
+            <button id="skip-btn">
+                Skip
+            </button>
+
+            <!-- Next Button -->
+            <button id="next-btn">
+                Next
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Result Container -->
+    <div class="result-container hide">
+
+        <h2>Quiz Completed 🎉</h2>
+
+        <p id="score-text">
+            Your Score : 0 / 10
+        </p>
+
+        <!-- Play Again Button -->
+        <button id="play-again-btn">
+            Play Again
+        </button>
+
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        Loading Questions...
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>

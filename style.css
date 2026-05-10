@@ -1,0 +1,320 @@
+/* Remove Default Browser Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #1d2671,
+        #c33764
+    );
+
+    overflow: hidden;
+}
+
+/* Main Quiz Container */
+.quiz-container {
+    width: 90%;
+    max-width: 700px;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+    color: white;
+
+    animation: fadeIn 0.5s ease;
+}
+
+/* Quiz Header */
+.quiz-header {
+    margin-bottom: 25px;
+}
+
+/* Main Heading */
+.quiz-header h1 {
+    text-align: center;
+
+    margin-bottom: 20px;
+
+    font-size: 2.5rem;
+
+    letter-spacing: 1px;
+}
+
+/* Question Count and Timer */
+.question-count,
+.timer {
+    display: inline-block;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    padding: 10px 15px;
+
+    border-radius: 10px;
+
+    margin-right: 10px;
+
+    font-size: 1rem;
+
+    margin-bottom: 10px;
+}
+
+/* Question Text */
+#question {
+    margin-bottom: 25px;
+
+    line-height: 1.5;
+
+    font-size: 1.5rem;
+}
+
+/* Answer Buttons Container */
+.answer-buttons {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+/* Individual Answer Button */
+.answer-btn {
+    background: rgba(255, 255, 255, 0.15);
+
+    border: 2px solid transparent;
+
+    color: white;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    font-size: 1rem;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.answer-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+
+    transform: translateX(5px);
+
+    border-color: white;
+}
+
+/* Selected Answer */
+.answer-btn.selected {
+    background: white;
+
+    color: #1d2671;
+
+    font-weight: bold;
+}
+
+/* Footer Buttons */
+.quiz-footer {
+    margin-top: 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+}
+
+/* Next and Skip Buttons */
+#next-btn,
+#skip-btn,
+#play-again-btn {
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+/* Next Button */
+#next-btn {
+    background: #00c9a7;
+
+    color: white;
+}
+
+/* Next Hover */
+#next-btn:hover {
+    background: #00a98b;
+
+    transform: scale(1.05);
+}
+
+/* Skip Button */
+#skip-btn {
+    background: #ff4b5c;
+
+    color: white;
+}
+
+/* Skip Hover */
+#skip-btn:hover {
+    background: #e63946;
+
+    transform: scale(1.05);
+}
+
+/* Result Container */
+.result-container {
+    width: 90%;
+    max-width: 500px;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    backdrop-filter: blur(10px);
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    color: white;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+    animation: fadeIn 0.5s ease;
+}
+
+/* Result Heading */
+.result-container h2 {
+    font-size: 2rem;
+
+    margin-bottom: 20px;
+}
+
+/* Score Text */
+#score-text {
+    font-size: 1.3rem;
+
+    margin-bottom: 30px;
+}
+
+/* Play Again Button */
+#play-again-btn {
+    background: #ffd166;
+
+    color: black;
+}
+
+/* Play Again Hover */
+#play-again-btn:hover {
+    background: #ffb703;
+
+    transform: scale(1.05);
+}
+
+/* Hide Class */
+.hide {
+    display: none;
+}
+
+/* Loading Screen */
+.loading-screen {
+    position: absolute;
+
+    color: white;
+
+    font-size: 2rem;
+
+    font-weight: bold;
+
+    animation: pulse 1s infinite;
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+    0% {
+        opacity: 0.4;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.4;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .quiz-container,
+    .result-container {
+        padding: 20px;
+    }
+
+    #question {
+        font-size: 1.2rem;
+    }
+
+    .quiz-header h1 {
+        font-size: 2rem;
+    }
+
+    .quiz-footer {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    #next-btn,
+    #skip-btn {
+        width: 100%;
+    }
+}
